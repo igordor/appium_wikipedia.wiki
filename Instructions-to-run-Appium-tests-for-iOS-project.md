@@ -9,7 +9,7 @@
 7. type `cucumber` and hit return key
 
 ### Configure Appium App to work with Xcode 7
-# Precondition:
+**Precondition:**
 * download Xcode 7
 * Download and install Xcode 7 ( if you have older version, upgrade please)
 https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
